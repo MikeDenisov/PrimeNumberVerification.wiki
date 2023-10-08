@@ -10,11 +10,12 @@ To achieve scalability for hundreds of servers, from the application perspective
 * Create docker image, and put configuration in environment variables.
 * Add Monitoring Strategy to publish service instance state to external monitoring system. This will enable to monitor and heath-check all instances from one place.
 ### Monitor modification options
-Option 1: By switching the Output Strategy to utilize a distributed Pub/Sub Event Stream, we can connect all servers to a single monitoring service and consume aggregated service statistics at predefined intervals.
-
-Option 2: Alternatively, we can segregate the Monitor Module into a distinct service responsible for processing messages from a set of servers. While this simplifies the service itself and makes modifications to the monitoring system more straightforward, it may result in a substantial increase in internal traffic and the potential for the Event Stream to become a bottleneck.
+**Option 1:** By switching the Output Strategy to utilize a distributed Pub/Sub Event Stream, we can connect all servers to a single monitoring service and consume aggregated service statistics at predefined intervals.
 
 <img src="https://github.com/MikeDenisov/PrimeNumberVerification/assets/2705064/d9455a5f-082c-428e-bb17-bdd6ad1e3c8d" width="600">
+
+**Option 2:** Alternatively, we can segregate the Monitor Module into a distinct service responsible for processing messages from a set of servers. While this simplifies the service itself and makes modifications to the monitoring system more straightforward, it may result in a substantial increase in internal traffic and the potential for the Event Stream to become a bottleneck.
+
 <img src="https://github.com/MikeDenisov/PrimeNumberVerification/assets/2705064/b358b522-55f7-4e95-92de-07242f48e64a" width="600">
 
 ### High-scale design overview
