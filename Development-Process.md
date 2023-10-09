@@ -9,7 +9,7 @@ With a timeline of 5 days, I structured my work into the following steps:
 4. Bringing all components together, testing, polishing, etc.
 5. Documentation.
 
-Following this plan, I began by developing the MVP for the module and then iteratively improved it within the day's timeframe.
+Following this plan, I began each day by developing the MVP for the planned module and then iteratively improved it within the day's timeframe.
 
 ## Server
 During the design of the server-side component, I considered potential bottlenecks that could impact its performance. My candidates for bottlenecks were as follows:
