@@ -39,8 +39,3 @@ The Rate Limiter encapsulates logic that ensures the required rate of requests. 
 
 ### Results Processor Worker
 This worker processes requests, retrieves results from the queue, and works in a single thread. It updates the collected statistics and prints it using the console.
-
-## Conclusion
-I'm not sure what else to add to this document, except that it was an interesting and enjoyable task.
-
-Thank you for assigning it. I really enjoyed working on it! :)
